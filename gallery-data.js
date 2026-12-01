@@ -160,6 +160,12 @@ window.GALLERY_DATA = {
       "label": "November 2026",
       "photoOfTheMonthDay": null,
       "photos": []
+    },
+    {
+      "id": "2026-12",
+      "label": "December 2026",
+      "photoOfTheMonthDay": null,
+      "photos": []
     }
   ]
 };
